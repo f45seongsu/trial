@@ -376,6 +376,8 @@ footer a{text-decoration:underline}
 .lead-now.kakao-first .lead-now-btn.kakao{box-shadow:0 0 0 3px var(--blue)}
 .sticky-done a{color:var(--red);text-decoration:underline}
 
+.price b s{display:block;color:inherit;opacity:.45;font-weight:600;font-size:.45em;line-height:1.2}
+.bf-tag{display:table;background:#E4002B;color:#fff;font-size:12px;font-weight:800;padding:3px 8px;margin-bottom:6px;letter-spacing:.02em}
 </style>
 </head>
 <body>
@@ -395,7 +397,7 @@ footer a{text-decoration:underline}
 <div class="buy"><div class="wrap">
   <div>
     <p>코치 2명이 함께하는 그룹 수업입니다. 운동이 처음이어도 코치의 안내에 따라 참여할 수 있습니다.</p>
-    <div class="price"><b>40,000원</b><span>7일 무제한 체험</span></div>
+    <div class="price"><b data-bf>40,000원</b><span>7일 무제한 체험</span></div>
   </div>
   <div>
     <a href="javascript:void(0)" class="btn" onclick="openLeadModal()">체험 신청하기</a>
@@ -532,7 +534,7 @@ footer a{text-decoration:underline}
   <div class="wrap">
     <img src="img/logo-white.png" alt="F45 성수" width="640" height="271">
     <h2>7일 동안<br>직접 경험해 보세요</h2>
-    <p>7일 무제한 체험 40,000원 · 사용 전 전액 환불</p>
+    <p data-bf>7일 무제한 체험 40,000원 · 사용 전 전액 환불</p>
     <a href="javascript:void(0)" class="btn" onclick="openLeadModal()">체험 신청하기</a>
     <p class="ask"><a href="https://pf.kakao.com/_dnQdxj/chat" onclick="trackContact('kakao')">카카오톡</a> · <a href="https://ig.me/m/f45_seongsu" data-dm onclick="trackContact('insta')">인스타 DM</a>으로 문의하기</p>
   </div>
@@ -542,7 +544,7 @@ footer a{text-decoration:underline}
 
 <div class="sticky-cta" id="stickyCta">
   <div id="stickyFormView">
-    <div class="sticky-note">F45 성수 7일 체험 40,000원 · 이름과 번호만 남겨 주세요</div>
+    <div class="sticky-note" data-bf>F45 성수 7일 체험 40,000원 · 이름과 번호만 남겨 주세요</div>
     <div class="sticky-row">
       <input class="sticky-input" type="text" id="sf-name" placeholder="이름" autocomplete="name" maxlength="20">
       <input class="sticky-input" type="tel" id="sf-phone" placeholder="010-0000-0000" autocomplete="tel" inputmode="numeric" maxlength="13">
@@ -556,7 +558,7 @@ footer a{text-decoration:underline}
   <div class="lead-modal-box">
     <button class="lead-modal-close" onclick="closeLeadModal()" aria-label="닫기">×</button>
     <div class="lead-head">
-      <span class="lead-eyebrow">7일 무제한 체험 · 40,000원</span>
+      <span class="lead-eyebrow" data-bf>7일 무제한 체험 · 40,000원</span>
       <h2 class="lead-title">7일 무제한 체험 <em>신청</em></h2>
       <p class="lead-desc">이름과 연락처를 남겨 주시면 <strong>24시간 안에</strong> 선택하신 방법으로 연락드립니다. 별도 선택이 없으면 문자로 안내합니다.<br>F45 성수 첫 방문 고객 대상 · 체험료는 첫 방문 때 현장 결제</p>
     </div>
@@ -740,7 +742,7 @@ function markDone(name, contact){
 function pixelLead(label, extra){
   if(typeof fbq === 'undefined') return;
   var eid = window.__leadEid || ('lead_' + Date.now() + '_' + Math.random().toString(36).slice(2,8));   // 서버 전송과 같은 ID
-  var p = { content_name: label, value: 40000, currency: 'KRW' };
+  var p = { content_name: label, value: window.__bf ? 29000 : 40000, currency: 'KRW' };
   for(var k in extra) p[k] = extra[k];
   fbq('track','Lead', p, {eventID: eid});
 }
@@ -950,5 +952,20 @@ function LT(ev, v, once){
 })();
 </script>
 
+<script>
+/* 블랙프라이데이 사전 이벤트: 2026-11-09 00:00 ~ 11-15 23:59 (KST) 동안만 7일 체험 29,000원 — 끝나면 자동으로 40,000원. 미리보기 ?bf=1 */
+(function(){
+  var now=Date.now(), from=Date.parse('2026-11-09T00:00:00+09:00'), to=Date.parse('2026-11-16T00:00:00+09:00');
+  if(location.search.indexOf('bf=1')<0 && (now<from || now>=to)) return;
+  window.__bf=true;
+  document.querySelectorAll('[data-bf]').forEach(function(el){
+    if(el.tagName==='B'){
+      el.innerHTML='<s>40,000원</s>29,000원';
+      var t=document.createElement('div'); t.className='bf-tag'; t.textContent='블프 사전 이벤트 · 11/15(일)까지';
+      el.parentNode.parentNode.insertBefore(t, el.parentNode);
+    } else el.textContent=el.textContent.replace('40,000원','29,000원 (11/15까지)');
+  });
+})();
+</script>
 </body>
 </html>
