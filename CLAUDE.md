@@ -11,3 +11,5 @@
 - 깔때기 기록 = Supabase `landing_events` (app 레포 `supabase/sql/23_landing_events.sql`, `LT()` 함수). 개인정보 넣지 말 것
 - 상담 없이 앱 예약: FAQ `#app` 칸(F45 Korea - New 앱 → 'Seongsu' 검색 → 가입·예약, 앱스토어·구글플레이 링크). 체험권 칸 아래 '앱으로 바로 예약하기'가 이 칸을 펼침. 앱 버튼 클릭은 landing_events contact '앱 설치(…)'
 - F45 소개 칸 숫자는 60여 개국·1,600여 곳(2024 기준). 예전 '3,000개 스튜디오'는 틀린 숫자라 쓰지 말 것
+- 상품권(바우처) QR 페이지: `v/index.html` (https://f45seongsu.github.io/trial/v/ — 인쇄된 바우처 QR이 이 주소를 가리키므로 경로 바꾸지 말 것). 사용기한 2027.12.31, 4단계 사용법, 문자 버튼은 '[상품권 사용]' 문구 자동 입력. noindex
+- 처음 오시는 분 안내: `guide/index.html` (F45 소개·시간표·위치·앱 가입·예약 방법). `v/` ↔ `guide/` 서로 링크. 가격·신청 폼 없음(상품권 고객용)

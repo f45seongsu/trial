@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>F45 성수 | 상품권 사용 안내</title>
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://f45seongsu.github.io/trial/v/">
+<meta property="og:title" content="F45 성수 | 일주일 무제한 체험권 사용 안내">
+<meta property="og:description" content="상품권 받으셨나요? 앱 설치부터 첫 방문까지 4단계로 안내해 드립니다.">
+<meta property="og:image" content="https://f45seongsu.github.io/trial/og-image.jpg">
+<link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css" rel="stylesheet">
+<style>
+:root{--navy:#0e0048;--red:#D6001C;--ink:#1c1b22;--sub:#55545e;--soft:#f3f3f1;--line:#e4e3e8;
+  --fk:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--fk);background:#fff;color:var(--ink);font-size:17px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;word-break:keep-all;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+h2{font-size:clamp(24px,6.4vw,32px);font-weight:900;line-height:1.25;letter-spacing:-0.03em;margin-bottom:18px}
+section{padding:44px 0}
+.eyebrow{display:block;font-size:12px;font-weight:800;letter-spacing:0.18em;color:var(--red);margin-bottom:8px}
+
+.top{background:var(--navy)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+.top img{width:84px}
+.top span{font-size:12px;font-weight:800;letter-spacing:0.16em;color:#ff4a5c}
+
+.hero{background:var(--navy);color:#fff;padding:26px 0 34px}
+.hero h1{font-size:clamp(32px,9vw,46px);font-weight:900;line-height:1.18;letter-spacing:-0.04em}
+.hero h1 em{font-style:normal;color:#ff2a40}
+.hero .en{display:block;margin-top:6px;font-size:12px;font-weight:700;letter-spacing:0.2em;color:rgba(255,255,255,0.7)}
+.hero p{margin-top:16px;color:rgba(255,255,255,0.85);font-size:16px}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.meta div{background:rgba(255,255,255,0.08);border-radius:8px;padding:12px 14px}
+.meta small{display:block;font-size:12px;color:rgba(255,255,255,0.65);font-weight:700}
+.meta b{font-size:17px;font-weight:800}
+
+.steps{list-style:none;display:grid;gap:12px}
+.steps li{border:1px solid var(--line);border-radius:10px;padding:18px 18px 18px 64px;position:relative}
+.steps .n{position:absolute;left:18px;top:14px;font-size:26px;font-weight:900;color:var(--red);letter-spacing:-0.02em}
+.steps b{display:block;font-size:19px;font-weight:900;color:var(--navy);margin-bottom:2px}
+.steps p{font-size:15px;color:var(--sub)}
+.steps p strong{color:var(--ink)}
+.row{display:flex;gap:8px;margin-top:12px}
+.row a{flex:1;text-align:center;background:var(--navy);color:#fff;font-size:15px;font-weight:800;padding:12px 6px;border-radius:8px}
+.row a.kk{background:#FEE500;color:#191919}
+.row a.alt{background:var(--soft);color:var(--navy)}
+.done{margin-top:16px;background:#fff1f2;color:var(--red);font-weight:800;border-radius:8px;padding:14px 16px;font-size:16px}
+
+.check{background:var(--soft)}
+.checks{list-style:none;display:grid;gap:14px}
+.checks li{position:relative;padding-left:34px;font-size:17px;font-weight:700;line-height:1.45}
+.checks li small{display:block;font-size:15px;font-weight:500;color:var(--sub);margin-top:2px}
+.checks li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:var(--red)
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/14px no-repeat}
+
+.more{display:block;background:var(--navy);color:#fff;border-radius:12px;overflow:hidden}
+.more img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.more div{padding:18px 20px 20px}
+.more small{font-size:13px;font-weight:700;color:rgba(255,255,255,0.7)}
+.more b{display:block;font-size:20px;font-weight:900;margin:2px 0 4px;letter-spacing:-0.02em}
+.more span{font-size:15px;font-weight:800;color:#ff4a5c}
+
+.contact{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.contact a{text-align:center;padding:14px 4px;border-radius:8px;background:var(--soft);font-size:15px;font-weight:800;color:var(--navy)}
+.contact a.kk{background:#FEE500;color:#191919}
+.addr{margin-top:16px;font-size:15px;color:var(--sub)}
+footer{padding:20px 20px 40px;text-align:center;font-size:12px;color:var(--sub)}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a href="../guide/"><img src="../img/logo-white.png" alt="F45 성수" width="640" height="271"></a>
+  <span>GIFT VOUCHER</span>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>일주일 <em>무제한</em> 체험권</h1>
+  <span class="en">7 DAYS UNLIMITED TRIAL</span>
+  <p>상품권을 받으셨군요! 아래 순서대로 예약하시면 7일 동안 F45 성수의 모든 수업에 횟수 제한 없이 참여하실 수 있습니다.</p>
+  <div class="meta">
+    <div><small>사용기한</small><b>2027. 12. 31. 까지</b></div>
+    <div><small>이용대상</small><b>상품권 소지자 1인</b></div>
+  </div>
+</div></div>
+
+<section id="how">
+  <div class="wrap">
+    <span class="eyebrow">HOW TO USE</span>
+    <h2>4단계로 예약하세요</h2>
+    <ol class="steps">
+      <li><span class="n">01</span><b>앱 설치</b>
+        <p><strong>F45 – Korea (New)</strong> 앱을 설치해 주세요.</p>
+        <div class="row">
+          <a href="https://apps.apple.com/kr/app/f45-korea-new/id6751717648" target="_blank" rel="noopener">App Store</a>
+          <a href="https://play.google.com/store/apps/details?id=ie.zappy.fennec.fskorea&amp;hl=ko" target="_blank" rel="noopener">Google Play</a>
+        </div></li>
+      <li><span class="n">02</span><b>스튜디오 선택</b>
+        <p>영어로 <strong>“SEONGSU”</strong>를 검색해 F45 성수를 고른 뒤 회원가입해 주세요.</p></li>
+      <li><span class="n">03</span><b>클래스 예약</b>
+        <p>원하는 날짜와 시간의 클래스를 예약해 주세요.</p></li>
+      <li><span class="n">04</span><b>예약 알리기</b>
+        <p>예약한 <strong>시간과 성함</strong>을 인스타그램 DM 또는 문자로 보내 주세요. <strong>‘상품권 사용’</strong>이라고 꼭 알려 주세요.</p>
+        <div class="row">
+          <a href="https://ig.me/m/f45_seongsu" data-dm>인스타 DM</a>
+          <a class="alt" id="smsBtn" href="sms:010-8379-1450">문자 보내기</a>
+        </div></li>
+    </ol>
+    <p class="done">첫 방문 안내 메시지를 받으시면 예약 완료!</p>
+  </div>
+</section>
+
+<section class="check">
+  <div class="wrap">
+    <span class="eyebrow">CHECK</span>
+    <h2>방문 전 확인해 주세요</h2>
+    <ul class="checks">
+      <li>상품권은 첫 방문 때 현장에 꼭 제출해 주세요<small>실물 상품권을 챙겨 오셔야 사용 처리됩니다</small></li>
+      <li>실내 운동화 · 운동복 · 물병을 챙겨 주세요<small>외부에서 신던 신발은 신을 수 없습니다</small></li>
+      <li>클래스 15분 전에 도착해 주세요<small>첫 방문 때 코치가 오리엔테이션을 진행합니다</small></li>
+      <li>샤워실 · 수건 · 어메니티가 준비되어 있습니다<small>주차 1시간 무료</small></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <a class="more" href="../guide/">
+      <img src="../img/team.jpg" alt="F45 성수에서 함께 운동한 사람들" width="1200" height="900" loading="lazy">
+      <div>
+        <small>F45 성수가 처음이신가요?</small>
+        <b>F45 소개 · 위치 · 앱 가입과 예약 방법</b>
+        <span>자세히 보기 →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>궁금한 점이 있으신가요?</h2>
+    <div class="contact">
+      <a href="tel:010-8379-1450">전화</a>
+      <a class="kk" href="https://pf.kakao.com/_dnQdxj/chat">카카오톡</a>
+      <a href="https://ig.me/m/f45_seongsu" data-dm>인스타 DM</a>
+    </div>
+    <p class="addr">F45 성수 · 서울 성동구 아차산로 92 에스빌딩 B1 (성수역 4번 출구 바로 앞)</p>
+  </div>
+</section>
+
+<footer>TEAM TRAINING ★ LIFE CHANGING · F45 성수</footer>
+
+<script>
+// 문자 버튼: '상품권 사용' 문구를 미리 채워 둠 (아이폰은 &body=, 그 외 ?body=)
+(function(){
+  var el = document.getElementById('smsBtn');
+  var body = '[상품권 사용] 예약 알려드려요.\n예약 시간: \n성함: ';
+  el.href = 'sms:010-8379-1450' + (/iPhone|iPad|iPod/.test(navigator.userAgent) ? '&' : '?') + 'body=' + encodeURIComponent(body);
+})();
+// 인스타 DM: 앱이 있으면 앱으로 연결
+document.querySelectorAll('[data-dm]').forEach(function(a){
+  a.addEventListener('click', function(e){
+    var u = 'f45_seongsu', ua = navigator.userAgent;
+    if(/Android/i.test(ua)){
+      e.preventDefault();
+      location.href = 'intent://ig.me/m/' + u + '#Intent;scheme=https;package=com.instagram.android;S.browser_fallback_url=' +
+        encodeURIComponent('https://www.instagram.com/' + u + '/') + ';end';
+    }
+  });
+});
+</script>
+</body>
+</html>
