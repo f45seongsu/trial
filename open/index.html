@@ -258,6 +258,20 @@ footer a{text-decoration:underline}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.fu{opacity:1;transform:none}html{scroll-behavior:auto}}
 
+
+/* WHY F45 */
+.why{background:var(--soft)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:28px}
+.nums div{background:#fff;padding:18px 16px}
+.nums b{display:block;font-family:var(--fe);font-weight:900;font-size:32px;letter-spacing:-.02em;color:var(--navy);line-height:1.1}
+.nums b small{font-family:var(--fk);font-size:14px;font-weight:800;margin-left:2px}
+.nums span{font-size:13px;color:var(--sub);font-weight:600}
+.pillars{display:grid;gap:10px;margin-top:14px}
+.pillars>div{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px}
+.pillars .k{font-family:var(--fe);font-weight:700;font-size:11px;letter-spacing:.2em;color:var(--red);margin-bottom:6px}
+.pillars b{display:block;font-size:18px;font-weight:900;letter-spacing:-.02em;margin-bottom:4px}
+.pillars span{font-size:14.5px;color:var(--sub)}
+@media(min-width:860px){.nums{grid-template-columns:repeat(4,1fr)}.pillars{grid-template-columns:repeat(4,1fr)}}
 /* ── 신청 창 · 하단 바 (index.html과 같은 모양) ── */
 .sticky-cta{
   position:fixed;bottom:-160px;left:0;width:100%;
@@ -477,7 +491,7 @@ footer a{text-decoration:underline}
 
 <nav class="nav"><div class="wrap">
   <a href="#top"><img src="../img/logo-white.png" alt="F45 성수" width="640" height="271"></a>
-  <div class="links"><a href="#class">수업</a><a href="#coaching">코칭</a><a href="#tt">시간표</a><a href="#apply">체험권</a><a href="#loc">위치</a></div>
+  <div class="links"><a href="#why">F45</a><a href="#class">수업</a><a href="#coaching">코칭</a><a href="#tt">시간표</a><a href="#apply">체험권</a><a href="#loc">위치</a></div>
   <a class="cta" href="#apply">7일권 신청 ↗</a>
 </div></nav>
 
@@ -490,9 +504,9 @@ footer a{text-decoration:underline}
   </div>
   <div class="wrap"><div class="grid">
     <div>
-      <div class="tags">CARDIO · RESISTANCE · HYBRID</div>
+      <div class="tags">GLOBAL GYM. LOCAL COMMUNITY.</div>
       <h1><span class="en">45</span>분,<br>팀 트레이닝</h1>
-      <p class="in"><i>in</i>성수역 4번 출구 앞, F45 성수</p>
+      <p class="in">퍼스널 트레이닝처럼 코치가 챙기는 그룹 운동<br><i>in</i>성수역 4번 출구 앞, F45 성수</p>
     </div>
     <div>
       <div class="pricebox">
@@ -524,10 +538,30 @@ footer a{text-decoration:underline}
     <div>
       <div class="eyebrow w">INSIDE F45 SEONGSU</div>
       <h2>45분은<br>이렇게 지나갑니다</h2>
-      <p class="lead" style="color:rgba(255,255,255,.75)">타이머에 맞춰 스테이션을 돌고, 코치 2명이 옆에서 자세와 강도를 봐 드립니다. 끝나면 다 같이 하이파이브.</p>
+      <p class="lead" style="color:rgba(255,255,255,.75)">고강도 인터벌(HIIT), 서킷, 기능성 운동을 한 수업에 담았습니다. 스테이션마다 다른 부위를 쓰고, 화면이 동작 시범과 남은 시간을 보여 줍니다.</p>
       <div class="vbtns"><a class="btn" href="#apply">7일권 신청하기</a></div>
     </div>
     <video src="../f45-seongsu-video.mp4" poster="../hero-poster.jpg" muted loop playsinline preload="none" controls></video>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="eyebrow">WHY F45 WORKS</div>
+    <h2>전 세계 약 <span class="en">1,500</span>개 스튜디오가<br>같은 방식으로 운동합니다</h2>
+    <p class="lead">호주에서 시작한 F45는 짧은 시간에 근력과 지구력을 함께 키우도록 만든 45분 팀 트레이닝입니다.</p>
+    <div class="nums">
+      <div><b>45<small>분</small></b><span>한 번의 수업</span></div>
+      <div><b>5,000<small>+</small></b><span>워크아웃 동작</span></div>
+      <div><b>3<small>단계</small></b><span>Base · Build · Peak</span></div>
+      <div><b>1,500<small>+</small></b><span>전 세계 스튜디오</span></div>
+    </div>
+    <div class="pillars">
+      <div class="fu"><div class="k">SCIENCE-BACKED</div><b>45분에 전신을</b><span>전신을 쓰는 동작을 엮어 짧은 시간에 근력, 지구력, 운동 능력을 함께 높입니다.</span></div>
+      <div class="fu"><div class="k">FOR EVERYBODY</div><b>모든 수준을 위해</b><span>운동을 처음 하는 분부터 수십 년 해 온 분까지, 같은 수업에서 각자 강도로 운동합니다.</span></div>
+      <div class="fu"><div class="k">COMMUNITY</div><b>함께라서 계속하게</b><span>옆 사람의 응원과 약속이 동기가 됩니다. 비교하지 않고, 눈치 보지 않는 분위기입니다.</span></div>
+      <div class="fu"><div class="k">STRUCTURED</div><b>단계가 있는 프로그램</b><span>Base, Build, Peak 3단계로 짜여 있어서 다닐수록 힘과 체력이 차근차근 붙습니다.</span></div>
+    </div>
   </div>
 </section>
 
@@ -535,11 +569,11 @@ footer a{text-decoration:underline}
   <div class="wrap">
     <div class="eyebrow">01 / THE CLASS</div>
     <h2><span class="en">ONE ROOM.</span><br><span class="en">THREE WAYS TO MOVE.</span></h2>
-    <p class="lead">프로그램은 매일 바뀝니다. 요일마다 운동 성격이 달라서 일주일을 다니면 온몸을 고르게 쓰게 됩니다.</p>
+    <p class="lead">F45는 'Functional 45', 45분 기능성 운동이라는 뜻입니다. 5,000개가 넘는 동작으로 워크아웃이 매일 새로 짜이고, 유산소·근력·하이브리드가 돌아가며 진행됩니다.</p>
     <div class="ways">
-      <div class="way fu"><img src="../img/cardio.jpg" alt="바이크를 타는 회원과 응원하는 코치" loading="lazy"><div class="t"><span class="day">월 · 수</span><div class="k">CARDIO</div><h3>유산소</h3><p>심박수를 끌어올리는 인터벌 운동</p></div></div>
-      <div class="way fu"><img src="../img/resistance.jpg" alt="케틀벨 운동을 하는 회원과 코치" loading="lazy"><div class="t"><span class="day">화 · 목</span><div class="k">RESISTANCE</div><h3>근력</h3><p>덤벨 · 케틀벨로 하는 전신 근력 운동</p></div></div>
-      <div class="way fu"><img src="../img/hybrid.jpg" alt="슬레드를 미는 회원" loading="lazy"><div class="t"><span class="day">금 · 토</span><div class="k">HYBRID</div><h3>하이브리드</h3><p>유산소와 근력을 한 수업에 (토요일은 1시간)</p></div></div>
+      <div class="way fu"><img src="../img/cardio.jpg" alt="바이크를 타는 회원과 응원하는 코치" loading="lazy"><div class="t"><span class="day">월 · 수</span><div class="k">CARDIO</div><h3>유산소</h3><p>짧게 몰아치고 쉬기를 반복하며 심박수와 지구력을 끌어올립니다</p></div></div>
+      <div class="way fu"><img src="../img/resistance.jpg" alt="케틀벨 운동을 하는 회원과 코치" loading="lazy"><div class="t"><span class="day">화 · 목</span><div class="k">RESISTANCE</div><h3>근력</h3><p>덤벨 · 케틀벨로 근력을 키우는 전신 운동</p></div></div>
+      <div class="way fu"><img src="../img/hybrid.jpg" alt="슬레드를 미는 회원" loading="lazy"><div class="t"><span class="day">금 · 토</span><div class="k">HYBRID</div><h3>하이브리드</h3><p>40초 운동 · 15초 휴식처럼 유산소와 근력을 한 수업에 (토요일은 1시간)</p></div></div>
     </div>
     <div class="trio">
       <figure class="fu"><img src="../img/hero.jpg" alt="운동하는 회원" loading="lazy"><figcaption>MOVE</figcaption></figure>
@@ -554,11 +588,11 @@ footer a{text-decoration:underline}
     <div>
       <div class="eyebrow">02 / COACHING</div>
       <h2>무엇부터 할지<br>고민하지 않아도 됩니다</h2>
-      <p class="lead">수업마다 코치 2명이 함께합니다. 동작을 먼저 보여 드리고, 운동하는 동안 자세와 강도를 확인합니다.</p>
+      <p class="lead">퍼스널 트레이닝의 효과와 관심을 그룹 수업에서. 수업마다 코치 2명이 함께하며 동작을 그 자리에서 바로잡고, 끝까지 할 수 있게 옆에서 끌어 줍니다.</p>
       <div class="points">
         <div class="point"><span class="n">2</span><div><b>수업마다 코치 2명</b><span>한 명은 시범과 진행, 한 명은 자세를 봐 드립니다</span></div></div>
         <div class="point"><span class="n">45</span><div><b>준비 운동부터 마무리까지 45분</b><span>점심시간이나 출근 전에도 부담 없는 길이</span></div></div>
-        <div class="point"><span class="n">ALL</span><div><b>체력이 달라도 같은 수업</b><span>무게와 동작을 각자에게 맞게 조절합니다</span></div></div>
+        <div class="point"><span class="n">ALL</span><div><b>체력이 달라도 같은 수업</b><span>운동을 처음 하는 분도, 오래 해 온 분도. 모든 동작은 난이도를 바꿀 수 있습니다</span></div></div>
       </div>
     </div>
     <div class="pic fu"><img src="../img/coach.jpg" alt="동작을 알려 주는 코치" loading="lazy"></div>
@@ -671,6 +705,10 @@ footer a{text-decoration:underline}
       <div class="a">수업이 시작되면 각자 자신의 운동에 집중합니다. 조용히 운동만 하고 가는 회원도 많습니다. 함께 운동하는 환경이 꾸준한 운동 습관을 만드는 데 도움이 된다는 연구 결과도 있습니다.<span class="ref">Heinrich et al., Health Behavior Research (2022)</span></div></details>
     <details><summary>체험은 어떻게 신청하나요?</summary>
       <div class="a">이름과 연락처를 남겨 주시면 24시간 안에 선택하신 방법(문자 · 전화 · 카톡)으로 일정과 준비물을 안내해 드립니다. 체험료는 첫 방문 때 현장에서 결제하시면 됩니다.</div></details>
+    <details><summary>일주일에 몇 번 오면 좋을까요?</summary>
+      <div class="a">유산소, 근력, 하이브리드를 번갈아 하는 것을 권합니다. 몸이 회복할 시간도 중요해서, 처음에는 주 2~3회로 시작해 늘려 가는 분이 많습니다. 체험 7일 동안은 매일 와도 됩니다.</div></details>
+    <details><summary>첫 수업 전에 무엇을 하면 되나요?</summary>
+      <div class="a">수업 시작 10~15분 전에 오시면 코치가 공간과 운동 방법을 먼저 안내해 드립니다. 실내용 운동화, 땀이 잘 마르는 편한 운동복, 물통만 챙겨 오세요.</div></details>
     <details id="app"><summary>상담 없이 바로 예약할 수 있나요?</summary>
       <div class="a">네, F45 앱에서 직접 가입하고 예약하실 수 있습니다.
         <ol class="steps-ol"><li>'F45 Korea - New' 앱을 설치합니다</li><li>영어로 'Seongsu'를 검색해 F45 성수를 고르고 가입합니다</li><li>원하는 수업을 예약하고 시간에 맞춰 오시면 됩니다</li></ol>
@@ -679,8 +717,6 @@ footer a{text-decoration:underline}
           <a href="https://apps.apple.com/kr/app/f45-korea-new/id6751717648" target="_blank" rel="noopener">App Store</a>
           <a href="https://play.google.com/store/apps/details?id=ie.zappy.fennec.fskorea&amp;hl=ko" target="_blank" rel="noopener">Google Play</a>
         </div></div></details>
-    <details><summary>준비물은 무엇인가요?</summary>
-      <div class="a">실내용 운동화(필수), 편한 운동복, 물통을 챙겨 주세요. 밖에서 신던 운동화는 안 됩니다.</div></details>
     <details><summary>크로스핏과 무엇이 다른가요?</summary>
       <div class="a">F45는 경쟁보다 함께 운동하는 분위기를 중요하게 생각합니다. 일상에 필요한 움직임 위주의 기능성 운동으로 체력을 기릅니다.</div></details>
     <details><summary>다른 F45 지점에서 체험권을 썼는데 신청할 수 있나요?</summary>
@@ -1117,7 +1153,7 @@ function LT(ev, v, once){
   }
   window.addEventListener('scroll', function(){ if(!ticking){ ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
   // 어느 구역까지 봤나 (화면에 40% 이상 보이면)
-  var zones = [['#how','이용 방법'], ['#film','영상'], ['#class','수업'], ['#coaching','코칭'], ['#tt','시간표'], ['#apply','신청 칸'], ['#gallery','갤러리'], ['#after','시설'], ['#faq','FAQ'], ['#loc','위치']];
+  var zones = [['#how','이용 방법'], ['#film','영상'], ['#why','왜 F45'], ['#class','수업'], ['#coaching','코칭'], ['#tt','시간표'], ['#apply','신청 칸'], ['#gallery','갤러리'], ['#after','시설'], ['#faq','FAQ'], ['#loc','위치']];
   if('IntersectionObserver' in window){
     var io = new IntersectionObserver(function(ents){
       ents.forEach(function(en){ if(en.isIntersecting){ LT('see', en.target.getAttribute('data-lt'), true); io.unobserve(en.target); } });
